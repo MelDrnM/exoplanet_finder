@@ -1,0 +1,82 @@
+Feature_1,Feature_2,Correlation,Feature_1_Name,Feature_2_Name
+st_teff,st_teff,1.0,Temperature,Temperature
+st_rad,st_teff,0.5715520569108721,Stellar Radius,Temperature
+st_mass,st_teff,0.19906003331519181,Stellar Mass,Temperature
+st_met,st_teff,-0.03696402056697473,Metallicity,Temperature
+st_logg,st_teff,-0.6497017258322405,Surface Gravity,Temperature
+st_luminosity,st_teff,0.5790865177943265,Luminosity,Temperature
+st_density,st_teff,-0.6848665523450014,Stellar Density,Temperature
+pl_rade,st_teff,0.4271904074682476,pl_rade,Temperature
+pl_bmasse,st_teff,0.2039103232142501,pl_bmasse,Temperature
+st_teff,st_rad,0.5715520569108721,Temperature,Stellar Radius
+st_rad,st_rad,1.0,Stellar Radius,Stellar Radius
+st_mass,st_rad,0.45934345283241856,Stellar Mass,Stellar Radius
+st_met,st_rad,0.11690422384028085,Metallicity,Stellar Radius
+st_logg,st_rad,-0.9136200570330381,Surface Gravity,Stellar Radius
+st_luminosity,st_rad,0.8746463033934381,Luminosity,Stellar Radius
+st_density,st_rad,-0.5025578153382634,Stellar Density,Stellar Radius
+pl_rade,st_rad,0.5494852948511858,pl_rade,Stellar Radius
+pl_bmasse,st_rad,0.3242802151921022,pl_bmasse,Stellar Radius
+st_teff,st_mass,0.19906003331519181,Temperature,Stellar Mass
+st_rad,st_mass,0.45934345283241856,Stellar Radius,Stellar Mass
+st_mass,st_mass,1.0,Stellar Mass,Stellar Mass
+st_met,st_mass,0.06883365419999768,Metallicity,Stellar Mass
+st_logg,st_mass,-0.16687476132606996,Surface Gravity,Stellar Mass
+st_luminosity,st_mass,0.6066787864115304,Luminosity,Stellar Mass
+st_density,st_mass,-0.14371310402197784,Stellar Density,Stellar Mass
+pl_rade,st_mass,0.43070273858062286,pl_rade,Stellar Mass
+pl_bmasse,st_mass,0.2734011720967289,pl_bmasse,Stellar Mass
+st_teff,st_met,-0.03696402056697473,Temperature,Metallicity
+st_rad,st_met,0.11690422384028085,Stellar Radius,Metallicity
+st_mass,st_met,0.06883365419999768,Stellar Mass,Metallicity
+st_met,st_met,1.0,Metallicity,Metallicity
+st_logg,st_met,-0.11084444524545918,Surface Gravity,Metallicity
+st_luminosity,st_met,-0.026624497995775005,Luminosity,Metallicity
+st_density,st_met,-0.1336638278099698,Stellar Density,Metallicity
+pl_rade,st_met,0.20623769601523015,pl_rade,Metallicity
+pl_bmasse,st_met,-0.07483534520834947,pl_bmasse,Metallicity
+st_teff,st_logg,-0.6497017258322405,Temperature,Surface Gravity
+st_rad,st_logg,-0.9136200570330381,Stellar Radius,Surface Gravity
+st_mass,st_logg,-0.16687476132606996,Stellar Mass,Surface Gravity
+st_met,st_logg,-0.11084444524545918,Metallicity,Surface Gravity
+st_logg,st_logg,1.0,Surface Gravity,Surface Gravity
+st_luminosity,st_logg,-0.7045806725479933,Luminosity,Surface Gravity
+st_density,st_logg,0.6347344597753812,Stellar Density,Surface Gravity
+pl_rade,st_logg,-0.4359133189903645,pl_rade,Surface Gravity
+pl_bmasse,st_logg,-0.2524251407360255,pl_bmasse,Surface Gravity
+st_teff,st_luminosity,0.5790865177943265,Temperature,Luminosity
+st_rad,st_luminosity,0.8746463033934381,Stellar Radius,Luminosity
+st_mass,st_luminosity,0.6066787864115304,Stellar Mass,Luminosity
+st_met,st_luminosity,-0.026624497995775005,Metallicity,Luminosity
+st_logg,st_luminosity,-0.7045806725479933,Surface Gravity,Luminosity
+st_luminosity,st_luminosity,1.0,Luminosity,Luminosity
+st_density,st_luminosity,-0.33532719861181526,Stellar Density,Luminosity
+pl_rade,st_luminosity,0.6429093347505553,pl_rade,Luminosity
+pl_bmasse,st_luminosity,0.4218656654470712,pl_bmasse,Luminosity
+st_teff,st_density,-0.6848665523450014,Temperature,Stellar Density
+st_rad,st_density,-0.5025578153382634,Stellar Radius,Stellar Density
+st_mass,st_density,-0.14371310402197784,Stellar Mass,Stellar Density
+st_met,st_density,-0.1336638278099698,Metallicity,Stellar Density
+st_logg,st_density,0.6347344597753812,Surface Gravity,Stellar Density
+st_luminosity,st_density,-0.33532719861181526,Luminosity,Stellar Density
+st_density,st_density,1.0,Stellar Density,Stellar Density
+pl_rade,st_density,-0.28660506605466873,pl_rade,Stellar Density
+pl_bmasse,st_density,-0.10611038666084661,pl_bmasse,Stellar Density
+st_teff,pl_rade,0.4271904074682476,Temperature,pl_rade
+st_rad,pl_rade,0.5494852948511858,Stellar Radius,pl_rade
+st_mass,pl_rade,0.43070273858062286,Stellar Mass,pl_rade
+st_met,pl_rade,0.20623769601523015,Metallicity,pl_rade
+st_logg,pl_rade,-0.4359133189903645,Surface Gravity,pl_rade
+st_luminosity,pl_rade,0.6429093347505553,Luminosity,pl_rade
+st_density,pl_rade,-0.28660506605466873,Stellar Density,pl_rade
+pl_rade,pl_rade,1.0,pl_rade,pl_rade
+pl_bmasse,pl_rade,0.48564206721905967,pl_bmasse,pl_rade
+st_teff,pl_bmasse,0.2039103232142501,Temperature,pl_bmasse
+st_rad,pl_bmasse,0.3242802151921022,Stellar Radius,pl_bmasse
+st_mass,pl_bmasse,0.2734011720967289,Stellar Mass,pl_bmasse
+st_met,pl_bmasse,-0.07483534520834947,Metallicity,pl_bmasse
+st_logg,pl_bmasse,-0.2524251407360255,Surface Gravity,pl_bmasse
+st_luminosity,pl_bmasse,0.4218656654470712,Luminosity,pl_bmasse
+st_density,pl_bmasse,-0.10611038666084661,Stellar Density,pl_bmasse
+pl_rade,pl_bmasse,0.48564206721905967,pl_rade,pl_bmasse
+pl_bmasse,pl_bmasse,1.0,pl_bmasse,pl_bmasse

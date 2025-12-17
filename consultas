@@ -1,0 +1,19 @@
+SELECT 
+    s.hostname AS "Sistema Estelar",
+    s.sy_pnum AS "N° Planetas",
+    ROUND(s.sy_dist, 2) AS "Distancia (pc)",
+    ROUND(s.sy_vmag, 2) AS "Magnitud V"
+FROM sistemas_estelares s
+ORDER BY s.sy_dist ASC
+LIMIT 10;
+SELECT 
+    e.pl_name AS "Exoplaneta",
+    ROUND(e.pl_rade, 2) AS "Radio (R⊕)",
+    ROUND(e.pl_eqt, 0) AS "Temp. Eq. (K)",
+    s.st_spectype AS "Tipo Estelar",
+    ROUND(s.st_teff, 0) AS "Temp. Estelar (K)"
+FROM exoplanetas e
+INNER JOIN estrellas s ON e.estrella_id = s.estrella_id
+WHERE e.pl_eqt BETWEEN 200 AND 350
+  AND e.pl_rade BETWEEN 0.5 AND 2.0
+ORDER BY e.pl_eqt;

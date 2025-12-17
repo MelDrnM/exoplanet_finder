@@ -1,0 +1,69 @@
+feature,Importance,Target,Model,Feature_Name
+st_rad,0.0257958083274512,Radius,RandomForest,Stellar Radius
+st_met,0.0233152595574767,Radius,RandomForest,Metallicity
+st_logg,0.0218208822142481,Radius,RandomForest,Surface Gravity
+st_teff_x_rad,0.0212949701883454,Radius,RandomForest,Temp × Radius
+st_mass_rad_ratio,0.0210758141992317,Radius,RandomForest,Mass/Radius Ratio
+st_mass,0.0175349391893237,Radius,RandomForest,Stellar Mass
+sy_dist,0.0170602905153757,Radius,RandomForest,Distance
+log_st_mass,0.0163479451193294,Radius,RandomForest,Log(Mass)
+st_mass_x_met,0.0145359032389089,Radius,RandomForest,Mass × Metallicity
+st_density,0.0103465064886171,Radius,RandomForest,Stellar Density
+log_st_teff,0.0097175485191564,Radius,RandomForest,log_st_teff
+st_teff,0.0096044077531518,Radius,RandomForest,Temperature
+st_luminosity,0.0079998277565696,Radius,RandomForest,Luminosity
+sy_pnum,0.0058942998472061,Radius,RandomForest,Num. Planets
+is_multiplanet,0.0049022101715042,Radius,RandomForest,Multi-planet System
+method_transit,0.0003609134324109,Radius,RandomForest,Transit Method
+method_rv,7.414208993549107e-06,Radius,RandomForest,Radial Velocity
+st_mass_rad_ratio,0.0503764504892151,Radius,LightGBM,Mass/Radius Ratio
+st_teff_x_rad,0.0441579155247776,Radius,LightGBM,Temp × Radius
+st_rad,0.0437516931506984,Radius,LightGBM,Stellar Radius
+st_mass,0.0391031758032762,Radius,LightGBM,Stellar Mass
+st_teff,0.0375080811835432,Radius,LightGBM,Temperature
+sy_dist,0.035009028712009,Radius,LightGBM,Distance
+st_logg,0.0312752515781248,Radius,LightGBM,Surface Gravity
+st_density,0.0293504702981798,Radius,LightGBM,Stellar Density
+sy_pnum,0.0280386640046052,Radius,LightGBM,Num. Planets
+st_met,0.0265013974670281,Radius,LightGBM,Metallicity
+st_luminosity,0.022435738735721,Radius,LightGBM,Luminosity
+st_mass_x_met,0.0219280849140389,Radius,LightGBM,Mass × Metallicity
+log_st_mass,0.0111669857292475,Radius,LightGBM,Log(Mass)
+log_st_teff,0.0,Radius,LightGBM,log_st_teff
+is_multiplanet,0.0,Radius,LightGBM,Multi-planet System
+method_transit,0.0,Radius,LightGBM,Transit Method
+method_rv,0.0,Radius,LightGBM,Radial Velocity
+st_rad,0.3018976322266386,Mass,RandomForest,Stellar Radius
+sy_pnum,0.1175034759797834,Mass,RandomForest,Num. Planets
+st_mass_x_met,0.0944488237552475,Mass,RandomForest,Mass × Metallicity
+st_luminosity,0.0845574455045043,Mass,RandomForest,Luminosity
+method_transit,0.0740446828184112,Mass,RandomForest,Transit Method
+st_density,0.0726081783903636,Mass,RandomForest,Stellar Density
+sy_dist,0.0716011575065362,Mass,RandomForest,Distance
+method_rv,0.0643103524072817,Mass,RandomForest,Radial Velocity
+st_teff_x_rad,0.0538056476193561,Mass,RandomForest,Temp × Radius
+is_multiplanet,0.0441443315594317,Mass,RandomForest,Multi-planet System
+st_logg,0.0429200229876912,Mass,RandomForest,Surface Gravity
+st_met,0.037627959670362,Mass,RandomForest,Metallicity
+st_mass_rad_ratio,0.0317447727711684,Mass,RandomForest,Mass/Radius Ratio
+log_st_mass,0.0248302476685693,Mass,RandomForest,Log(Mass)
+st_mass,0.0211042334408554,Mass,RandomForest,Stellar Mass
+st_teff,0.0123501791488647,Mass,RandomForest,Temperature
+log_st_teff,0.011570058159687,Mass,RandomForest,log_st_teff
+st_rad,0.3373252340696354,Mass,LightGBM,Stellar Radius
+sy_pnum,0.1849545501599614,Mass,LightGBM,Num. Planets
+sy_dist,0.1474550064272825,Mass,LightGBM,Distance
+method_transit,0.1354030616570151,Mass,LightGBM,Transit Method
+st_luminosity,0.1244184750702851,Mass,LightGBM,Luminosity
+st_mass_x_met,0.1012933614681836,Mass,LightGBM,Mass × Metallicity
+st_teff,0.0861919832632514,Mass,LightGBM,Temperature
+st_density,0.0802293404683573,Mass,LightGBM,Stellar Density
+st_logg,0.0761635628939747,Mass,LightGBM,Surface Gravity
+st_mass_rad_ratio,0.0597821979934122,Mass,LightGBM,Mass/Radius Ratio
+st_mass,0.059244107069023,Mass,LightGBM,Stellar Mass
+method_rv,0.058541615464107,Mass,LightGBM,Radial Velocity
+st_met,0.0566115125677219,Mass,LightGBM,Metallicity
+st_teff_x_rad,0.0300865059163568,Mass,LightGBM,Temp × Radius
+log_st_mass,0.0045772541935573,Mass,LightGBM,Log(Mass)
+is_multiplanet,0.0,Mass,LightGBM,Multi-planet System
+log_st_teff,0.0,Mass,LightGBM,log_st_teff

@@ -1,0 +1,11 @@
+KPI,Value,Category
+Total Exoplanets,3469.0,Data
+Total Systems,2672.0,Data
+Discovery Methods,10.0,Data
+Best Radius Model R²,0.2641910432448328,Model Performance
+Best Mass Model R²,0.5660284561108038,Model Performance
+Classification Accuracy,0.7893805309734513,Model Performance
+Classification ROC-AUC,0.8703355637420745,Model Performance
+Planets in Habitable Zone,56.0,Science
+Metal-rich Stars (%),0.17296050735082155,Science
+Multi-planet Systems,1354.0,Science

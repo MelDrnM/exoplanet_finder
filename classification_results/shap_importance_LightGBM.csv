@@ -1,0 +1,17 @@
+feature,feature_code,mean_abs_shap
+Gravedad Superficial [log g],st_logg,1.0401835334501246
+Ratio Masa/Radio,st_mass_rad_ratio,0.7481587493053381
+Metalicidad [Fe/H],st_met,0.44478275173944154
+Temperatura Efectiva [K],st_teff,0.409425242192456
+Densidad Estelar,st_density,0.31928561288875135
+Distancia [pc],sy_dist,0.2830082558915555
+Luminosidad Estelar [L☉],st_luminosity,0.2569847231108601
+Masa Estelar [M☉],st_mass,0.24170880807715614
+Masa × Metalicidad,st_mass_x_met,0.21945593988044015
+Radio Estelar [R☉],st_rad,0.20965534043137626
+Log(Masa Estelar),log_st_mass,0.14410636248908948
+Masa Tipo Solar,is_solar_mass,0.013664009516361814
+Estrella Tipo F/G/K,is_fgk_star,0.0015095682810629758
+Log(Temperatura),log_st_teff,0.0
+Alta Metalicidad (>0.2),is_metal_rich,0.0
+Ancho Zona Habitable [AU],HZ_width,0.0

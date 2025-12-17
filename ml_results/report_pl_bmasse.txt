@@ -1,0 +1,43 @@
+================================================================================
+REPORTE DE PREDICCIÓN: pl_bmasse
+================================================================================
+
+Fecha: 2025-12-06 09:40:43
+Target: pl_bmasse
+Modelos entrenados: 3
+
+MÉTRICAS DE PERFORMANCE
+--------------------------------------------------------------------------------
+      Modelo       R2     RMSE      MAE
+RandomForest 0.566028 0.666589 0.464628
+    LightGBM 0.530444 0.693380 0.473305
+      Linear 0.442406 0.755591 0.578219
+
+TOP FEATURES (SHAP)
+--------------------------------------------------------------------------------
+
+RandomForest:
+                 feature   feature_code  mean_abs_shap
+      Radio Estelar [R☉]         st_rad       0.301898
+Núm. Planetas en Sistema        sy_pnum       0.117503
+      Masa × Metalicidad  st_mass_x_met       0.094449
+Luminosidad Estelar [L☉]  st_luminosity       0.084557
+        Método: Tránsito method_transit       0.074045
+        Densidad Estelar     st_density       0.072608
+          Distancia [pc]        sy_dist       0.071601
+Método: Velocidad Radial      method_rv       0.064310
+     Temperatura × Radio  st_teff_x_rad       0.053806
+ Sistema Multiplanetario is_multiplanet       0.044144
+
+LightGBM:
+                     feature      feature_code  mean_abs_shap
+          Radio Estelar [R☉]            st_rad       0.337325
+    Núm. Planetas en Sistema           sy_pnum       0.184955
+              Distancia [pc]           sy_dist       0.147455
+            Método: Tránsito    method_transit       0.135403
+    Luminosidad Estelar [L☉]     st_luminosity       0.124418
+          Masa × Metalicidad     st_mass_x_met       0.101293
+    Temperatura Efectiva [K]           st_teff       0.086192
+            Densidad Estelar        st_density       0.080229
+Gravedad Superficial [log g]           st_logg       0.076164
+            Ratio Masa/Radio st_mass_rad_ratio       0.059782

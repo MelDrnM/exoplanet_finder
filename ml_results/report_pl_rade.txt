@@ -1,0 +1,43 @@
+================================================================================
+REPORTE DE PREDICCIÓN: pl_rade
+================================================================================
+
+Fecha: 2025-12-06 09:40:39
+Target: pl_rade
+Modelos entrenados: 3
+
+MÉTRICAS DE PERFORMANCE
+--------------------------------------------------------------------------------
+      Modelo        R2     RMSE      MAE
+RandomForest  0.264191 0.304527 0.221038
+    LightGBM  0.152283 0.326865 0.235549
+      Linear -2.398139 0.654430 0.271584
+
+TOP FEATURES (SHAP)
+--------------------------------------------------------------------------------
+
+RandomForest:
+                     feature      feature_code  mean_abs_shap
+          Radio Estelar [R☉]            st_rad       0.025796
+          Metalicidad [Fe/H]            st_met       0.023315
+Gravedad Superficial [log g]           st_logg       0.021821
+         Temperatura × Radio     st_teff_x_rad       0.021295
+            Ratio Masa/Radio st_mass_rad_ratio       0.021076
+           Masa Estelar [M☉]           st_mass       0.017535
+              Distancia [pc]           sy_dist       0.017060
+           Log(Masa Estelar)       log_st_mass       0.016348
+          Masa × Metalicidad     st_mass_x_met       0.014536
+            Densidad Estelar        st_density       0.010347
+
+LightGBM:
+                     feature      feature_code  mean_abs_shap
+            Ratio Masa/Radio st_mass_rad_ratio       0.050376
+         Temperatura × Radio     st_teff_x_rad       0.044158
+          Radio Estelar [R☉]            st_rad       0.043752
+           Masa Estelar [M☉]           st_mass       0.039103
+    Temperatura Efectiva [K]           st_teff       0.037508
+              Distancia [pc]           sy_dist       0.035009
+Gravedad Superficial [log g]           st_logg       0.031275
+            Densidad Estelar        st_density       0.029350
+    Núm. Planetas en Sistema           sy_pnum       0.028039
+          Metalicidad [Fe/H]            st_met       0.026501

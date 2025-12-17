@@ -1,0 +1,72 @@
+Year,Method,Discoveries,Cumulative_Discoveries
+2004,Other,3,3
+2005,Other,1,4
+2006,Other,3,7
+2007,Other,1,8
+2008,Other,5,13
+2009,Other,1,14
+2010,Other,4,18
+2011,Other,6,24
+2013,Other,7,31
+2014,Other,6,37
+2015,Other,3,40
+2016,Other,3,43
+2017,Other,2,45
+2018,Other,7,52
+2019,Other,7,59
+2020,Other,9,68
+2021,Other,19,87
+2022,Other,35,122
+2023,Other,33,155
+2024,Other,26,181
+2025,Other,24,205
+1995,Radial Velocity,1,1
+1996,Radial Velocity,4,5
+1998,Radial Velocity,6,11
+1999,Radial Velocity,11,22
+2000,Radial Velocity,15,37
+2001,Radial Velocity,12,49
+2002,Radial Velocity,27,76
+2003,Radial Velocity,20,96
+2004,Radial Velocity,18,114
+2005,Radial Velocity,33,147
+2006,Radial Velocity,20,167
+2007,Radial Velocity,32,199
+2008,Radial Velocity,36,235
+2009,Radial Velocity,72,307
+2010,Radial Velocity,40,347
+2011,Radial Velocity,43,390
+2012,Radial Velocity,28,418
+2013,Radial Velocity,29,447
+2014,Radial Velocity,31,478
+2015,Radial Velocity,37,515
+2016,Radial Velocity,42,557
+2017,Radial Velocity,37,594
+2018,Radial Velocity,43,637
+2019,Radial Velocity,59,696
+2020,Radial Velocity,43,739
+2021,Radial Velocity,70,809
+2022,Radial Velocity,107,916
+2023,Radial Velocity,42,958
+2024,Radial Velocity,17,975
+2025,Radial Velocity,45,1020
+2006,Transit,1,1
+2007,Transit,5,6
+2008,Transit,8,14
+2009,Transit,7,21
+2010,Transit,26,47
+2011,Transit,34,81
+2012,Transit,10,91
+2013,Transit,29,120
+2014,Transit,254,374
+2015,Transit,53,427
+2016,Transit,819,1246
+2017,Transit,65,1311
+2018,Transit,219,1530
+2019,Transit,62,1592
+2020,Transit,94,1686
+2021,Transit,362,2048
+2022,Transit,95,2143
+2023,Transit,81,2224
+2024,Transit,12,2236
+2025,Transit,8,2244

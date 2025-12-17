@@ -1,0 +1,26 @@
+================================================================================
+REPORTE DE CLASIFICACIÓN: EXISTENCIA DE EXOPLANETAS
+================================================================================
+
+Fecha: 2025-12-06 09:32:47
+Dataset: 2,822 estrellas
+Features: 16
+Modelos: 3
+
+MÉTRICAS DE PERFORMANCE
+--------------------------------------------------------------------------------
+      Modelo  Accuracy  Precision   Recall       F1  ROC-AUC
+    Logistic  0.553982   0.546584 0.624113 0.582781 0.556612
+RandomForest  0.759292   0.741722 0.794326 0.767123 0.845651
+    LightGBM  0.789381   0.767213 0.829787 0.797274 0.870336
+
+MEJOR MODELO: LightGBM
+--------------------------------------------------------------------------------
+              precision    recall  f1-score   support
+
+Sin planetas       0.82      0.75      0.78       283
+Con planetas       0.77      0.83      0.80       282
+
+    accuracy                           0.79       565
+   macro avg       0.79      0.79      0.79       565
+weighted avg       0.79      0.79      0.79       565

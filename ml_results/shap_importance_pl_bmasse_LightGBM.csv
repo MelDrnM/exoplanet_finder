@@ -1,0 +1,18 @@
+feature,feature_code,mean_abs_shap
+Radio Estelar [R☉],st_rad,0.3373252340696354
+Núm. Planetas en Sistema,sy_pnum,0.1849545501599614
+Distancia [pc],sy_dist,0.14745500642728254
+Método: Tránsito,method_transit,0.13540306165701518
+Luminosidad Estelar [L☉],st_luminosity,0.12441847507028511
+Masa × Metalicidad,st_mass_x_met,0.1012933614681836
+Temperatura Efectiva [K],st_teff,0.08619198326325142
+Densidad Estelar,st_density,0.08022934046835731
+Gravedad Superficial [log g],st_logg,0.07616356289397475
+Ratio Masa/Radio,st_mass_rad_ratio,0.05978219799341229
+Masa Estelar [M☉],st_mass,0.05924410706902309
+Método: Velocidad Radial,method_rv,0.05854161546410703
+Metalicidad [Fe/H],st_met,0.056611512567721914
+Temperatura × Radio,st_teff_x_rad,0.03008650591635684
+Log(Masa Estelar),log_st_mass,0.004577254193557303
+Sistema Multiplanetario,is_multiplanet,0.0
+log_st_teff,log_st_teff,0.0
